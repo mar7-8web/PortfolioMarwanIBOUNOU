@@ -446,3 +446,387 @@ html {
 .contact-item a:hover {
     color: #b08b5a;
 }
+
+/* ======================= RESPONSIVE DESIGN ======================= */
+
+/* TABLET - 1024px e abaixo */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 160px;
+    }
+
+    body {
+        margin-left: 160px;
+    }
+
+    .apropos-container {
+        gap: 30px;
+    }
+
+    .competences-container {
+        gap: 30px;
+    }
+
+    .accueil-content h1 {
+        font-size: 36px;
+    }
+
+    .accueil-content p {
+        font-size: 18px;
+    }
+}
+
+/* MOBILE LANDSCAPE e TABLETS PEQUENOS - 768px e abaixo */
+@media (max-width: 768px) {
+    /* === SIDEBAR === */
+    .sidebar {
+        position: fixed;
+        left: -200px;
+        width: 200px;
+        height: 100vh;
+        transition: left 0.3s ease;
+        z-index: 1000;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    /* === BODY === */
+    body {
+        margin-left: 0;
+    }
+
+    /* === HAMBURGER MENU === */
+    .hamburger {
+        display: flex;
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        z-index: 1001;
+        flex-direction: column;
+        justify-content: space-around;
+        width: 40px;
+        height: 30px;
+        background: transparent;
+        border: none;
+        cursor: pointer;
+    }
+
+    .hamburger span {
+        width: 100%;
+        height: 3px;
+        background: #b08b5a;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(10px, 10px);
+    }
+
+    .hamburger.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    /* === HERO SECTION === */
+    .accueil {
+        min-height: 80vh;
+    }
+
+    .accueil-content h1 {
+        font-size: 28px;
+    }
+
+    .accueil-content p {
+        font-size: 16px;
+    }
+
+    .btn-accueil {
+        font-size: 16px;
+        padding: 10px 24px;
+    }
+
+    /* === ABOUT SECTION === */
+    .apropos {
+        padding: 50px 20px;
+    }
+
+    .apropos-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .apropos h2 {
+        font-size: 26px;
+    }
+
+    .presentation p {
+        font-size: 16px;
+    }
+
+    .parcours-item h3 {
+        font-size: 18px;
+    }
+
+    .parcours-item p {
+        font-size: 14px;
+    }
+
+    /* === COMPETENCES SECTION === */
+    .competences {
+        padding: 50px 20px;
+    }
+
+    .competences h2 {
+        font-size: 26px;
+    }
+
+    .competences-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .competence-item h3 {
+        font-size: 18px;
+    }
+
+    .competence-item p {
+        font-size: 14px;
+    }
+
+    /* === PROJETS SECTION === */
+    .projets {
+        padding: 50px 20px;
+    }
+
+    .projets h2 {
+        font-size: 26px;
+    }
+
+    .projets-intro {
+        font-size: 16px;
+    }
+
+    .projets-filtres button {
+        padding: 6px 14px;
+        margin: 5px 4px;
+        font-size: 14px;
+    }
+
+    .projets-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .projet-card {
+        padding: 15px;
+    }
+
+    .projet-image {
+        height: 200px;
+    }
+
+    /* === CONTACT SECTION === */
+    .contact {
+        padding: 50px 20px;
+    }
+
+    .contact h2 {
+        font-size: 26px;
+    }
+
+    .contact-intro {
+        font-size: 16px;
+    }
+
+    .contact-container {
+        gap: 20px;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contact-item {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* MOBILE PEQUENO - 480px e abaixo */
+@media (max-width: 480px) {
+    /* === HEADER === */
+    .hamburger {
+        width: 35px;
+        height: 26px;
+    }
+
+    /* === HERO SECTION === */
+    .accueil {
+        min-height: 60vh;
+    }
+
+    .accueil-content h1 {
+        font-size: 22px;
+        margin-bottom: 8px;
+    }
+
+    .accueil-content p {
+        font-size: 14px;
+    }
+
+    .btn-accueil {
+        font-size: 14px;
+        padding: 8px 20px;
+        margin-top: 20px;
+    }
+
+    /* === ABOUT SECTION === */
+    .apropos {
+        padding: 40px 15px;
+    }
+
+    .apropos h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .presentation p {
+        font-size: 15px;
+        line-height: 1.5;
+    }
+
+    .parcours-item {
+        margin-bottom: 15px;
+        padding-left: 12px;
+    }
+
+    .parcours-item h3 {
+        font-size: 16px;
+    }
+
+    .parcours-item p {
+        font-size: 13px;
+    }
+
+    /* === COMPETENCES SECTION === */
+    .competences {
+        padding: 40px 15px;
+    }
+
+    .competences h2 {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+
+    .competence-item h3 {
+        font-size: 16px;
+    }
+
+    .competence-item p {
+        font-size: 13px;
+    }
+
+    /* === PROJETOS SECTION === */
+    .projetos {
+        padding: 40px 15px;
+    }
+
+    .projetos h2 {
+        font-size: 22px;
+    }
+
+    .projetos-intro {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .projetos-filtres button {
+        padding: 5px 12px;
+        margin: 4px 3px;
+        font-size: 12px;
+    }
+
+    .projeto-image {
+        height: 150px;
+        font-size: 14px;
+    }
+
+    /* === CONTACT SECTION === */
+    .contact {
+        padding: 40px 15px;
+        min-height: auto;
+    }
+
+    .contact h2 {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .contact-intro {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .contact-item {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .contact-item i {
+        font-size: 28px;
+    }
+
+    .contact-item h3 {
+        font-size: 18px;
+    }
+
+    .contact-item a {
+        font-size: 14px;
+    }
+}
+
+/* SIDEBAR RESPONSIVO - Estado aberto */
+@media (max-width: 768px) {
+    .sidebar.active ul {
+        display: block;
+    }
+
+    .sidebar-header {
+        margin-bottom: 25px;
+    }
+
+    .sidebar-header img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .sidebar-header h2 {
+        font-size: 16px;
+    }
+}
+
+/* OVERLAY para quando sidebar está aberta em mobile */
+@media (max-width: 768px) {
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity 0.3s ease, visibility 0.3s ease;
+        z-index: 999;
+    }
+
+    body.sidebar-open::before {
+        opacity: 1;
+        visibility: visible;
+    }
+}

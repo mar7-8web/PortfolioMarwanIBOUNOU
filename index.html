@@ -11,8 +11,15 @@
 
 <body>
 
+    <!-- HAMBURGER MENU (Mobile) -->
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
     <!-- SIDEBAR -->
-    <nav class="sidebar">
+    <nav class="sidebar" id="sidebar">
         <div class="sidebar-header">
             <img src="./Pro.jpg" alt="Photo de profil">
             <h2>Marwan IBOUNOU</h2>
@@ -238,7 +245,11 @@
     <!-- SCRIPT ANIMATION -->
     <script>
         const elements = document.querySelectorAll('.fade-in');
+        const hamburger = document.getElementById('hamburger');
+        const sidebar = document.getElementById('sidebar');
+        const navLinks = document.querySelectorAll('.sidebar a');
 
+        // Scroll animation
         function checkVisibility() {
             elements.forEach(el => {
                 const rect = el.getBoundingClientRect();
@@ -247,6 +258,33 @@
                 }
             });
         }
+
+        // Hamburger menu toggle
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            sidebar.classList.toggle('active');
+            document.body.classList.toggle('sidebar-open');
+        });
+
+        // Close sidebar when a link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) {
+                    hamburger.classList.remove('active');
+                    sidebar.classList.remove('active');
+                    document.body.classList.remove('sidebar-open');
+                }
+            });
+        });
+
+        // Close sidebar if window is resized above 768px
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                hamburger.classList.remove('active');
+                sidebar.classList.remove('active');
+                document.body.classList.remove('sidebar-open');
+            }
+        });
 
         window.addEventListener('scroll', checkVisibility);
         window.addEventListener('load', checkVisibility);
