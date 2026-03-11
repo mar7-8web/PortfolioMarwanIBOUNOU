@@ -1,0 +1,448 @@
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 200px;
+  height: 100vh;
+
+  /* Transparence + flou */
+  background: rgba(0, 0, 0, 0.6);
+  background-color: black;
+  backdrop-filter: blur(8px);
+
+  padding-top: 20px;
+
+  /* Bordure plus fine et élégante */
+  border-right: 1px solid #b08b5a;
+
+  /* Coins arrondis plus subtils */
+  border-radius: 0 8px 8px 0;
+
+  /* Ombre douce */
+  box-shadow: 4px 0 12px rgba(0, 0, 0, 0.4);
+  
+
+  font-family: "Segoe UI", sans-serif;
+}
+.sidebar a {
+  color: #f5e6c8; /* Beige */
+  text-decoration: none;
+  font-size: 17px;
+  padding: 12px 20px;
+  display: block;
+  transition: 0.3s;
+  position: relative; /* Nécessaire pour l’animation */
+
+}
+
+.sidebar a:hover {
+  background-color: #2a2a2a; /* Noir un peu plus clair */
+  padding-left: 30px;
+  color: #b08b5a; /* Marron au survol */
+}
+.sidebar a::after {
+  content: "";
+  position: absolute;
+  left: 20px;
+  bottom: 8px;
+  width: 0;
+  height: 2px;
+  background-color: #b08b5a; /* Marron */
+  transition: width 0.3s ease;
+}
+
+.sidebar a:hover::after {
+  width: 60%;
+}
+
+.sidebar a i {
+  margin-right: 10px;
+  color: #b08b5a; /* Marron */
+  transition: 0.3s;
+}
+
+.sidebar a:hover i {
+  color: #f5e6c8; /* Beige */
+  transform: translateX(5px);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  margin-left: 200px;
+  min-height: 100vh;
+  height: 100%;
+}
+
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sidebar-header img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%; /* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin-left: 200px;
+}
+// ...existing code... Photo ronde */
+  object-fit: cover;
+  border: 2px solid #b08b5a; /* Marron */
+}
+
+.sidebar-header h2 {
+  color: #f5e6c8; /* Beige */
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.social-links a {
+  color: #b08b5a; /* Marron */
+  font-size: 28px;
+  margin-top: 10px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #f5e6c8; /* Beige */
+  transform: scale(1.1);
+}
+
+.accueil {
+  min-height: 100vh;
+  height: auto;
+ /* Plein écran */
+  background-image: url("./Elegant\ Abstract\ Brown\ Background\ _\ Vintage\ Aesthetic\ Landscape\ for\ Presentations.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* Effet parallax léger */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  /* Filtre sombre pour lisibilité */
+  position: relative;
+}
+
+.accueil::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45); /* Assombrit l’image */
+  backdrop-filter: blur(2px);
+}
+
+.accueil-content {
+  position: relative;
+  color: #f5e6c8; /* Beige */
+  animation: fadeIn 1.5s ease forwards;
+  opacity: 0;
+}
+
+.accueil-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.accueil-content p {
+  font-size: 22px;
+}
+
+/* Animation fade-in */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.btn-accueil {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 28px;
+  background-color: #b08b5a; /* Marron */
+  color: #1a1a1a;           /* Noir */
+  font-size: 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-weight: bold;
+}
+
+.btn-accueil:hover {
+  background-color: #f5e6c8; /* Beige */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.apropos {
+  background-color: #f5e6c8;
+  color: #1a1a1a;
+  padding: 80px 40px;
+  min-height: 100vh;
+  padding-top: 20px; /* tu peux même l’enlever si tu veux */
+}
+
+.apropos-container {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.apropos h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #b08b5a; /* Marron */
+}
+
+.presentation p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.parcours-item {
+  margin-bottom: 20px;
+  padding-left: 15px;
+  border-left: 3px solid #b08b5a;
+}
+
+.parcours-item h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.parcours-item p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+
+.competences {
+    background-color: #f5e6c8; /* Beige clair */
+    color: #1a1a1a;
+    padding: 80px 40px;
+    min-height: 100vh;
+}
+
+.competences h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #b08b5a;
+    margin-bottom: 40px;
+}
+
+.competences-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.competence-item h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #1a1a1a;
+}
+
+.competence-item p {
+    margin: 5px 0 10px;
+    font-size: 15px;
+    color: #333;
+}
+
+.bar {
+    width: 100%;
+    height: 10px;
+    background: rgba(0,0,0,0.15);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.bar span {
+    display: block;
+    height: 100%;
+    background: #b08b5a;
+    border-radius: 10px;
+    transition: width 1s ease;
+}
+
+.projets {
+    background-color: #f5e6c8;
+    color: #1a1a1a;
+    padding: 80px 40px;
+    min-height: 100vh;
+}
+
+.projets h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #b08b5a;
+    margin-bottom: 10px;
+}
+
+.projets-intro {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.projets-filtres {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.projets-filtres button {
+    background: none;
+    border: 2px solid #b08b5a;
+    padding: 8px 18px;
+    margin: 0 8px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.projets-filtres button:hover,
+.projets-filtres .active {
+    background: #b08b5a;
+    color: #1a1a1a;
+}
+
+.projets-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.projet-card {
+    background: rgba(0, 0, 0, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    border-left: 4px solid #b08b5a;
+}
+
+.projet-card:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.projet-image {
+    height: 160px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.projet-image.vide {
+    background: rgba(0, 0, 0, 0.15);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1a1a1a;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+
+.contact {
+    background-color: #f5e6c8; /* Beige clair */
+    color: #1a1a1a; /* Noir */
+    padding: 80px 40px;
+    min-height: 60vh;
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 32px;
+    color: #b08b5a; /* Marron */
+    margin-bottom: 20px;
+}
+
+.contact-intro {
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    background: rgba(0, 0, 0, 0.05);
+    padding: 25px 35px;
+    border-radius: 12px;
+    width: 260px;
+    transition: 0.3s ease;
+    border-left: 4px solid #b08b5a;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.contact-item i {
+    font-size: 32px;
+    color: #b08b5a;
+    margin-bottom: 10px;
+}
+
+.contact-item h3 {
+    margin: 10px 0 5px;
+    font-size: 22px;
+}
+
+.contact-item a {
+    color: #1a1a1a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-item a:hover {
+    color: #b08b5a;
+}
